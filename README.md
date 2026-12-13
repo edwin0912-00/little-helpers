@@ -6,9 +6,9 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 
 ## During the day
 
-<a href="https://github.com/edwin0912-00/tinyVoice-macOS"><img src="https://raw.githubusercontent.com/edwin0912-00/tinyVoice-macOS/main/demo/overlay-runtime.gif" width="100%" alt="tinyVoice moves from listening to processing a sentence about Tuesday’s meeting"></a>
+<a href="https://github.com/edwin0912-00/tinyVoice-macOS"><img src="https://raw.githubusercontent.com/edwin0912-00/tinyVoice-macOS/main/demo/story.gif" width="100%" alt="tinyVoice learns Caravela and tinyBrain finds the Friday handoff"></a>
 
-**[tinyVoice](https://github.com/edwin0912-00/tinyVoice-macOS)** keeps a sentence in view while you dictate. **[tinyBrain](https://github.com/edwin0912-00/tinyBrain-macOS)** helps you find the note again when you need to reply.
+**[tinyVoice](https://github.com/edwin0912-00/tinyVoice-macOS)** learns how you spell Caravela after one explicit correction. **[tinyBrain](https://github.com/edwin0912-00/tinyBrain-macOS)** finds the meeting where someone promised the build for Friday.
 
 <table>
 <tr><td width="50%" align="center"><a href="https://github.com/edwin0912-00/tinyBrain-macOS"><img src="https://raw.githubusercontent.com/edwin0912-00/tinyBrain-macOS/main/demo/native-panel.png" width="75%" alt="Search recent notes in tinyBrain"></a></td><td width="50%" align="center"><a href="https://github.com/edwin0912-00/tinySearch"><img src="https://raw.githubusercontent.com/edwin0912-00/tinySearch/main/demo/queue.png" width="94%" alt="Check the home download queue in tinySearch"></a></td></tr>
@@ -24,7 +24,7 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 
 **[tinyTV Kids](https://github.com/edwin0912-00/tinyTV-Kids)** checks the time left before bedtime. **[minisTV](https://github.com/edwin0912-00/minisTV-iPhone)** keeps playback within a fixed storage budget.
 
-*The interfaces use sample records and device state. The tinyVoice animation uses synthetic levels and example text. No household data is shown.*
+*The interfaces use sample records and device state. The tinyVoice replay uses synthetic speech and a sample meeting. No household data is shown.*
 
 ## What you can run
 
