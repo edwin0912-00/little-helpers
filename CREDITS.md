@@ -1,5 +1,7 @@
 # Components and acknowledgments
 
+Catalog by [Edwin Novak](https://github.com/edwin0912-00). The catalog grants no additional rights to the listed projects.
+
 Each project has its own terms. There is no single MIT license for this collection. Where a project has no license for original code, no additional reuse license is granted here.
 
 ## tinyBrain
