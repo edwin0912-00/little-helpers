@@ -8,7 +8,7 @@ Each project has its own terms. There is no single MIT license for this collecti
 
 Thanks to the authors of [KeyType](https://github.com/johnbean393/KeyType), [TabType](https://github.com/nilava/TabType), [Sombra](https://github.com/andlsac/Sombra), [Pretype](https://github.com/nikiomori/Pretype) and [Inkling](https://github.com/dafuct/Inkling-macOS). Their MIT notices are preserved in [Licenses](https://github.com/edwin0912-00/tinyBrain-macOS/tree/main/Licenses).
 
-The trailing-text filter derives from [Cotabby](https://github.com/FuJacob/cotabby) under [AGPL-3.0](https://github.com/edwin0912-00/tinyBrain-macOS/blob/main/Licenses/Cotabby-AGPL-3.0.txt). The [component record](https://github.com/edwin0912-00/tinyBrain-macOS/blob/main/COMPONENTS.md) maps changes to upstream commits. Keep those obligations in mind before distributing a combined app or running a modified version as a network service. SQLite is public domain. Apple supplies the system frameworks.
+The trailing-text filter through commit `8d45edb` derived from [Cotabby](https://github.com/FuJacob/cotabby) under [AGPL-3.0](https://github.com/edwin0912-00/tinyBrain-macOS/blob/main/Licenses/Cotabby-AGPL-3.0.txt). The current implementation uses Foundation. The [component record](https://github.com/edwin0912-00/tinyBrain-macOS/blob/main/COMPONENTS.md) maps changes to upstream commits. Keep those obligations in mind before distributing a combined app or running a modified version as a network service. SQLite is public domain. Apple supplies the system frameworks.
 
 ## tinyVoice
 
