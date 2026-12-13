@@ -6,7 +6,7 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 
 ## During the day
 
-<a href="https://github.com/edwin0912-00/tinyVoice-macOS"><img src="https://raw.githubusercontent.com/edwin0912-00/tinyVoice-macOS/main/demo/story.gif" width="100%" alt="tinyVoice learns Caravela and tinyBrain finds the Friday handoff"></a>
+<a href="https://github.com/edwin0912-00/tinyVoice-macOS"><img src="https://raw.githubusercontent.com/edwin0912-00/tinyVoice-macOS/main/demo/dictation.gif" width="100%" alt="English and Ukrainian dictation into a note with one spelling correction"></a>
 
 **[tinyVoice](https://github.com/edwin0912-00/tinyVoice-macOS)** learns how you spell Caravela after one explicit correction. **[tinyBrain](https://github.com/edwin0912-00/tinyBrain-macOS)** finds the meeting where someone promised the build for Friday.
 
@@ -24,7 +24,7 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 
 **[tinyTV Kids](https://github.com/edwin0912-00/tinyTV-Kids)** checks the time left before bedtime. **[minisTV](https://github.com/edwin0912-00/minisTV-iPhone)** keeps playback within a fixed storage budget.
 
-*The interfaces use sample records and device state. The tinyVoice replay uses synthetic speech and a sample meeting. No household data is shown.*
+*The interfaces use sample records and device state. The tinyVoice replay uses synthetic English and Ukrainian speech. No household data is shown.*
 
 ## What you can run
 
