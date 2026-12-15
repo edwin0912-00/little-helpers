@@ -26,7 +26,7 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 
 *The interfaces use sample records and device state. The tinyVoice replay uses synthetic English and Ukrainian speech. No household data is shown.*
 
-## What you can run
+## Helpers index
 
 | Helper | What it does | Public edition |
 | --- | --- | --- |
@@ -40,6 +40,10 @@ A phone on the sofa becomes a TV remote. A desk lamp starts to brighten before t
 | [minisTV](https://github.com/edwin0912-00/minisTV-iPhone) | Run a media server on an iPhone and control a TV without a Mac | iPhone panel, session manager, local media server and P2P cache |
 
 Start with the README of the app you want. Each link above opens an independent repository with its own code, examples and checks.
+
+## Not in this repository
+
+This repository is an index only (`README.md` and `CREDITS.md`). It does not contain application source code, binaries, model weights, personal records, or media catalogs; the eight helpers live in their own linked repositories above.
 
 ## Home use
 
